@@ -58,7 +58,6 @@ Tenho forte interesse em **SOC (Blue Team)**, com prática em **análise de logs
 <br/>
 
 **Blue Team / SOC**
-- 📊 SIEM: Splunk / Elastic (fundamentos, buscas, alertas, tuning)
 - 🧾 Logs: Linux e Windows
 - 🌐 Network: TCP/IP, DNS/HTTP, análise de tráfego
 
